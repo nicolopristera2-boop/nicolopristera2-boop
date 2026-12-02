@@ -21,8 +21,8 @@ Below is my project ecosystem. Feel free to explore them!
 
 ### 📫 How to reach me
 - 🌐 Visit my **[Live Portfolio](https://nicolopristera2-boop.github.io/Il-mio-portfolio-/)**
-- 💼 Connect with me on **[LinkedIn](https://www.linkedin.com/in/your-link/)** *(Replace with your actual link)*
-- 📧 Email me at: **[your-email@example.com]** *(Replace with your actual email)*
+- 💼 Connect with me on **[LinkedIn](www.linkedin.com/in/nicolò-pristerà-ab166b296)**
+- 📧 Email me at: **[nicolopristera2@gmail.com]**
 
 ---
 *"Technology serves art, and art inspires technology."*
